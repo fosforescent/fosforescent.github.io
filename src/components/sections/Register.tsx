@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import imageUrl from '@/assets/space-1278869_1920.jpg';
 // import Background2 from '../background2';
 
@@ -24,7 +24,63 @@ export default function Register() {
     // donate: false,
     info: false
   })
-  // const [message, setMessage] = useState('')
+  // Add state for the hidden Zoho form
+  const [zohoForm, setZohoForm] = useState<HTMLFormElement | null>(null)
+  
+  // Setup the hidden Zoho form
+  useEffect(() => {
+    // Create the hidden form container
+    const formContainer = document.createElement('div')
+    formContainer.style.display = 'none'
+    formContainer.innerHTML = `
+      <form name='WebToLeads6540102000000492949' 
+            action='https://crm.zoho.com/crm/WebToLeadForm'
+            method='POST' 
+            onSubmit='javascript:document.charset="UTF-8";'>
+        <input type='text' style='display:none;' name='xnQsjsdp' value='4a95627f26f00a2ac14375b64526eb7381f7da4b309c698c282d293c5b69d725'></input> 
+        <input type='hidden' name='zc_gad' id='zc_gad' value=''></input>
+        <input type='text' style='display:none;' name='xmIwtLD' value='71c5f83fdb7f04bec8cc16841eafbe4069c8f3697458f58ccacba4e32cb05e7bf0a928064183f391025abf8d22580476'></input> 
+        <input type='text' style='display:none;' name='actionType' value='TGVhZHM='></input>
+        <input type='text' style='display:none;' name='returnURL' value='https://info.fosforescent.com'></input>
+        <input type='text' id='Last_Name' name='Last Name'></input>
+        <input type='text' id='First_Name' name='First Name'></input>
+        <input type='text' id='Description' name='Description'></input>
+      </form>
+    `
+    document.body.appendChild(formContainer)
+    setZohoForm(formContainer.querySelector('form'))
+
+    // Cleanup on unmount
+    return () => {
+      document.body.removeChild(formContainer)
+    }
+  }, [])
+
+  // Shadow update Zoho form fields as user types
+  useEffect(() => {
+    if (zohoForm) {
+      const lastNameInput = zohoForm.querySelector('[name="Last Name"]') as HTMLInputElement
+      if (lastNameInput) lastNameInput.value = email
+    }
+  }, [email, zohoForm])
+
+  useEffect(() => {
+    if (zohoForm) {
+      const firstNameInput = zohoForm.querySelector('[name="First Name"]') as HTMLInputElement
+      if (firstNameInput) firstNameInput.value = name
+    }
+  }, [name, zohoForm])
+
+  useEffect(() => {
+    if (zohoForm) {
+      const descInput = zohoForm.querySelector('[name="Description"]') as HTMLInputElement
+      if (descInput) {
+        descInput.value = Object.keys(options)
+          .filter(key => options[key as keyof typeof options])
+          .join(', ')
+      }
+    }
+  }, [options, zohoForm])
 
   const submitFields = async (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault()
@@ -34,26 +90,24 @@ export default function Register() {
       return
     }
 
-    const formData = new FormData()
-    formData.append('EMAIL', email)
-    formData.append('b_c1057953c1f1f355cb15b5260_0f51e20ed7', '')
-    formData.append('FNAME', name)
-    formData.append('LNAME', Object.keys(options).map((key) => `${key}-${(options[key as keyof typeof options])}`).join(','))
+    try {
+      // Submit the hidden Zoho form if it exists
+      if (zohoForm) {
+        zohoForm.submit()
+      }
 
-    const res = await fetch('https://gmail.us9.list-manage.com/subscribe/post-json?u=c1057953c1f1f355cb15b5260&amp;id=0f51e20ed7&amp;f_id=00031ae1f0', {
-      body: formData,
-      method: 'POST',
-      mode: 'no-cors',
-    })
-
-    if (res) {
       toast({
-        // title: 'Thank you',
         description: "Thank you for submitting your information.",
         duration: 9000,
       })
       setHasSubmitted(true)
 
+    } catch (error) {
+      console.error('Error submitting form:', error)
+      toast({
+        description: "There was an error submitting your information. Please try again.",
+        duration: 9000,
+      })
     }
   }
 
@@ -80,7 +134,7 @@ export default function Register() {
       opacity: 1,
       position: 'relative',
     }} className="content-container">
-
+    <script id='wf_anal' src='https://crm.zohopublic.com/crm/WebFormAnalyticsServeServlet?rid=12a6146e446e7ae70a5c16fd8400a93a170bb7befb3ec9d35a4bf705f81747159ebd17b9f215ca18fe1388c615694fbegid83a55e6457a2a393ba778f1e8d2fca40f72422d1fda1a0fac7c7651c7fe2aba9gida25ad5bc04e78d8241d5557155394c3e7c4b943224fd11b18225d6b675b9ee4agide36b130abc1f9185f7c9fea0d12e5897681d9e308433d6d7df9d8bd82fa9a823&tw=eb273774122ecfaf7ed9d508ad60702f95adcb04fda78deca7260593f41de347'></script>
     <div className="register-content" style={{
       zIndex: 7,
       // position: 'absolute',
