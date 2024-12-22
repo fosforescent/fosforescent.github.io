@@ -148,7 +148,7 @@ export default function Home() {
           <p style={{
             paddingBottom: '1rem',
           }}>
-            Fosforescent is meant to be a platform and marketplace which seamlessly combines human and computer tasks in a runtime.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.  
+              Fosforescent aims to introduce decentralized decision-making processes into the every-day by creating a task marketplace as a proving ground for decentralized decision-making processes.  
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
@@ -158,7 +158,7 @@ export default function Home() {
                     <p style={{
             paddingBottom: '1rem',
           }}>
-            The mission is to increase the speed at which democratic decision-making processes can act, bringing their benefit of greater information from the ground to more organizations while giving people a greater voice in their everyday lives.
+            The mission is to increase the speed at which democratic decision-making processes can act, bringing greater information from the ground to more organizations while giving people a greater voice in their everyday lives.
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
@@ -168,7 +168,7 @@ export default function Home() {
           <p style={{
             paddingBottom: '1rem',
           }}>
-             Toward that end, Fosforescent aims to introduce decentralized decision-making processes into the every-day and provide readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resutlting gains.
+             Toward that end, Fosforescent aims seamlessly combines human and computer tasks in a runtime as well as providing readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resulting gains.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
