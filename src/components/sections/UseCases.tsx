@@ -163,12 +163,12 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-6" className="border-whispyblue/10">
-          <AccordionTrigger>Power of a programming language, on your phone</AccordionTrigger>
+          <AccordionTrigger>Mobile Programming Power</AccordionTrigger>
           <AccordionContent>
             <div style={{
               padding: '1rem 0',
             }}>
-              From the comfort of your phone you can plan your tasks, but you can also create and edit complex SOP's.  On the other hand, when it's time to execute, you can step through each task in a focus view.   
+              From the comfort of your phone, access the power of a full-fledged programming language.  You can plan your tasks, but you can also create and edit complex SOP's.  On the other hand, when it's time to execute, you can step through each task in a focus view.   
 
             </div>
           </AccordionContent>
