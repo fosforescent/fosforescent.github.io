@@ -55,11 +55,11 @@ export default function NavBar() {
               width: '100%',
               height: '100%',  
             }}
-            className="bg-gradient-to-l from-zinc-950/50 via-zinc-900/70 via-zinc-900/60 to-zinc-900/0"
+            className="bg-gradient-to-l from-zinc-950/50 via-zinc-900/60 via-zinc-900/30 to-zinc-900/0"
           >
             <div
               className={`
-                bg-gradient-to-t from-fosred/10 via-cyan-600/10 to-blue-900/30 
+                bg-gradient-to-t from-fosred/10 via-cyan-600/10 to-emerald-900/30 
                 p-10 
                 `} 
               style={{
@@ -69,7 +69,7 @@ export default function NavBar() {
                 boxSizing: 'border-box',
                 paddingBottom: "2rem",
                 height: "100%",
-                "maskImage": "linear-gradient(to left, black, black 80%, transparent)"
+                "maskImage": "linear-gradient(to left, black, rgba(0,0,0,200) 80%, transparent)"
               }}>
               <p>
                 <Button variant="ghost" className="hover:bg-whispyblue/5" >
