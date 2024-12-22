@@ -22,7 +22,7 @@ const router = createHashRouter([
     children: [
       {
         path: "/",
-        element: <Home />,
+        element: <Home position="" />,
       },
       {
         path: "/contact",
