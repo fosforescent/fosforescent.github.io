@@ -3,7 +3,7 @@ import imageUrl from '@/assets/space-1278869_1920.jpg';
 // import Background2 from '../background2';
 
 import { Input } from '../ui/input';
-import { Button } from '../ui/button';
+import { Button, buttonVariants } from '../ui/button';
 import { useToast } from '../ui/use-toast';
 import { Checkbox } from '../ui/checkbox';
 import { Toaster } from "@/components/ui/toaster"
@@ -42,10 +42,12 @@ export default function Register() {
         <input type='text' style='display:none;' name='xmIwtLD' value='71c5f83fdb7f04bec8cc16841eafbe4069c8f3697458f58ccacba4e32cb05e7bf0a928064183f391025abf8d22580476'></input> 
         <input type='text' style='display:none;' name='actionType' value='TGVhZHM='></input>
         <input type='text' style='display:none;' name='returnURL' value='https://info.fosforescent.com'></input>
-        <input type='text' id='Last_Name' name='Last Name'></input>
-        <input type='text' id='First_Name' name='First Name'></input>
-        <input type='text' id='Description' name='Description'></input>
+        <input type='text' id='Last_Name' name='Last Name' value="${email}"></input>
+        <input type='text' id='First_Name' name='First Name' value="${name}"></input>
+        <input type='text' id='Description' name='Description' value="${JSON.stringify(options)}"></input>
       </form>
+
+
     `
     document.body.appendChild(formContainer)
     setZohoForm(formContainer.querySelector('form'))
@@ -54,7 +56,7 @@ export default function Register() {
     return () => {
       document.body.removeChild(formContainer)
     }
-  }, [])
+  }, [email, name, options, validEmail])
 
   // Shadow update Zoho form fields as user types
   useEffect(() => {
@@ -93,6 +95,7 @@ export default function Register() {
     try {
       // Submit the hidden Zoho form if it exists
       if (zohoForm) {
+        console.log('submitting form')
         zohoForm.submit()
       }
 
@@ -134,7 +137,6 @@ export default function Register() {
       opacity: 1,
       position: 'relative',
     }} className="content-container">
-    <script id='wf_anal' src='https://crm.zohopublic.com/crm/WebFormAnalyticsServeServlet?rid=12a6146e446e7ae70a5c16fd8400a93a170bb7befb3ec9d35a4bf705f81747159ebd17b9f215ca18fe1388c615694fbegid83a55e6457a2a393ba778f1e8d2fca40f72422d1fda1a0fac7c7651c7fe2aba9gida25ad5bc04e78d8241d5557155394c3e7c4b943224fd11b18225d6b675b9ee4agide36b130abc1f9185f7c9fea0d12e5897681d9e308433d6d7df9d8bd82fa9a823&tw=eb273774122ecfaf7ed9d508ad60702f95adcb04fda78deca7260593f41de347'></script>
     <div className="register-content" style={{
       zIndex: 7,
       // position: 'absolute',
@@ -154,8 +156,15 @@ export default function Register() {
           backgroundColor: 'rgba(0,0,0,.5)',
           // marginTop: "33vh",   
         }} className="items-center">
- 
-        {hasSubmitted ? 
+
+          <a 
+            className={`bg-transparent ${buttonVariants({variant: 'outline'})} !border-fosgreen text-fosgreen hover:bg-fosgreen hover:text-zinc-900`}
+            href={`https://fosforescent.substack.com/subscribe`}
+            // onClick={submitFields}
+            target="_blank"
+            >Get Notified</a>
+
+        {/* {hasSubmitted ? 
           <div>
             <h1> You have submitted your information</h1>
           </div>
@@ -206,9 +215,9 @@ export default function Register() {
                 flexBasis: '50%',
                 minWidth: '50%',
               }} className="col-start-1">
-                <Input placeholder="Name" className="bg-transparent border-white focus-visible:ring-transparent" value={name} onChange={(e) => setName(e.target.value)} />
+                <Input placeholder="Name" className="bg-transparent border-white focus-visible:ring-transparent" value={name} onChange={(e) => setName(e.target.value)} /> */}
                 {/* <Textarea placeholder="message" className="bg-transparent border-white focus-visible:ring-none" value={message} onChange={(e) => setMessage(e.target.value)} /> */}
-              <br />
+              {/* <br />
               </div>
               <div className='lg:grid-cols-1 grid-cols-1' style={{
                 display: 'flex',
@@ -232,11 +241,11 @@ export default function Register() {
                   minWidth: '150px',
                 }}>
                   <Checkbox className="square" checked={options.contribute} onClick={() => { console.log('clicked'); setOptions({...options, contribute: !options.contribute})} }  /> Contribute
-                </div>
+                </div> */}
                 {/* <div>
                   <Checkbox checked={options.invest} onChange={(e) => setOptions(e)} />
                 </div> */}
-                <div className="text-left md:text-center" style={{
+                {/* <div className="text-left md:text-center" style={{
                   minWidth: '150px',
                 }}>
                   <Checkbox checked={options.info} onClick={() => setOptions({...options, info: !options.info})} /> Get Info
@@ -247,10 +256,11 @@ export default function Register() {
             </div>
 
           </div>
-          </form>)}
+          </form>)} */}
+          
+        <Toaster />
         </div>
 
-        <Toaster />
     </div>
 
 

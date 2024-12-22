@@ -98,6 +98,8 @@
     --fosorange-foreground: 9 100% 46%;
     --fosgreen: 169 100% 68%;
     --fosgreen-foreground: 169 100% 68%;
+    --fospurp: 312 100% 31%;
+    --fospurp-foreground: 312 100% 31%;
   }
  
   .dark {
@@ -128,6 +130,8 @@
     --fosorange-foreground: 9 100% 66%;
     --fosgreen: 169 100% 68%;
     --fosgreen-foreground: 169 100% 68%;
+    --fospurp: 312 100% 31%;
+    --fospurp-foreground: 312 100% 31%;
   }
 }
 

@@ -70,6 +70,10 @@ module.exports = {
           DEFAULT: "hsl(var(--fosorange))",
           foreground: "hsl(var(--fosorange-foreground))",
         },
+        fospurp: {
+          DEFAULT: "hsl(var(--fospurp))",
+          foreground: "hsl(var(--fospurp-foreground))",
+        },
         fosgreen: {
           DEFAULT: "hsl(var(--fosgreen))",
           foreground: "hsl(var(--fosgreen-foreground))",

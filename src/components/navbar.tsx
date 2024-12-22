@@ -47,7 +47,7 @@ export default function NavBar() {
             zIndex: 9,
           }} ><><HamburgerMenuIcon /> &nbsp; Menu</></Button> 
         </SheetTrigger>
-        <SheetContent className="w-[400px] sm:w-[540px] bg-gradient-radial from-green-400/5 via-cyan-900/5 to-blue-500/10 border-whispyblue/10">
+        <SheetContent className="w-[400px] sm:w-[540px] bg-gradient-radial from-green-700/20 via-cyan-600/30 to-blue-900/30 border-whispyblue/10">
           {/* <SheetHeader>
             <SheetTitle>Where to?</SheetTitle>
           </SheetHeader> */}
@@ -61,14 +61,14 @@ export default function NavBar() {
           }}>
             <p>
               <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                <NavLink to="/" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fosorange" /></NavLink>
+                <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fospurp" /></NavLink>
               </Button>
             </p>
-            <p>
+            {/* <p>
               <Button variant="ghost" className="hover:bg-whispyblue/5" >
               <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> About </NavLink>
               </Button>
-            </p>
+            </p> */}
             <p>
               <Button variant="ghost" className="hover:bg-whispyblue/5" >
               {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
@@ -83,7 +83,13 @@ export default function NavBar() {
             </p>
             <p>
               <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent/fosforescent-js"> Github <GitHubLogoIcon className="inline text-fosorange" /></a>
+              {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
+                <NavLink to="https://fosforescent.substack.com/" reloadDocument className={classFunc} onClick={() => setOpen(false)} target="_blank">Blog </NavLink>
+              </Button>
+            </p>
+            <p>
+              <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent/fosforescent-js"> Github <GitHubLogoIcon className="inline text-fospurp" /></a>
               </Button>
             </p>
             {/* <p>

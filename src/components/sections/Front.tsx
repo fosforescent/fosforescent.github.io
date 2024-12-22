@@ -45,17 +45,29 @@ export default function Front() {
 
             mixBlendMode: 'screen',
           }} className='text-white '>
+            <img src="/logo3-bare.png" alt="logo" style={{
+              width: 'auto',
+              height: '80px',
+              margin: '0 auto',
+              display: 'inline-block',
+              verticalAlign: 'baseline',
+              marginBottom: '-10px',
+              marginRight: '0px',
+            }}/>
             <h1 style={{
               fontSize: '40px',
               // textShadow: '0 1px 1px hsl(169, 100%, 57%)',
               fontFamily: 'sans-serif',
+              display: 'inline-block',
+              clear: 'right',
+              verticalAlign: '',
             }}> Fosforescent </h1>
-            <div style={{
+            {/* <div style={{
 
             }}
             className={`text-fosorange`}> 
               Work together with less human error
-            </div>
+            </div> */}
           </div>
           </div>
    

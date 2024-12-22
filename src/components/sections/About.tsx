@@ -135,26 +135,46 @@ export default function Home() {
               padding: '1rem',
               backgroundColor: '#0007'
               }} className="border-whispyblue/10 border-b border-t">
+                            <img src="/logo3-bare.png" alt="logo" style={{
+              width: 'auto',
+              height: '200px',
+              margin: '0 auto',
+              display: 'inline-block',
+              verticalAlign: 'baseline',
+              float: 'left',
+              marginBottom: '0px',
+              marginRight: '5px',
+            }}/>
           <p style={{
             paddingBottom: '1rem',
           }}>
-            Fosforescent is a platform and marketplace for collaborative checklists.  Use AI to generate a plan, or choose an existing one that's been rated highly by other users, then work together with your group to tweak and execute the plan.
+            Fosforescent is meant to be a platform and marketplace which seamlessly combines human and computer tasks in a runtime.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.  
           </p>
-          <p style={{
+          {/* <p style={{
             paddingBottom: '1rem',
           }}>
             The purposes of Fosforescent are to help people do things together, to help people do new things right the first time, and to help people manage many parallel tasks.  To this end, there will be a searchable marketplace where people can share their knowledge and be rewarded for it.  Workflows will be collaboratively editable, and will have mechanisms for group decision-making such as voting by any method, and the execution interface will provide task-related context to promote seamless context switching.
+          </p> */}
+                    <p style={{
+            paddingBottom: '1rem',
+          }}>
+            The mission is to increase the speed at which democratic decision-making processes can act, bringing their benefit of greater information from the ground to more organizations while giving people a greater voice in their everyday lives.
           </p>
-          <p style={{
+          {/* <p style={{
             paddingBottom: '1rem',
           }}>
             These checklists can be useful for individuals, businesses, groups of freelancers, households, or any group that needs to plan collaboratively.  Suppose you and some friends want to go on a RV trip.  None of you have ever done it before, so there are a lot of things that can go wrong.  With Fosforescent, you could find or generate a set of checklists and then tweak them with friends.  Then with a click of a button, you and your friends start getting prompts to add your gear inventory, vote on campsites, or add money to a shared pool. 
-          </p>
+          </p> */}
           <p style={{
             paddingBottom: '1rem',
           }}>
-            By codifying manual process, it also will allow us to bring tools available to software developers–-such as version control, typing, exception handling, atomicity, and methods for handling concurrency–-to anyone without need for coding. 
+             Toward that end, Fosforescent aims to introduce decentralized decision-making processes into the every-day and provide readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resutlting gains.
           </p>
+          {/* <p style={{
+            paddingBottom: '1rem',
+          }}>
+            By codifying manual process, it also will allow us to bring tools available to software developers–-such as version control, typing, exception handling, atomicity, and methods for handling concurrency–-to anyone without need for coding. 
+          </p> */}
           </div>
           </div>
       </div>
