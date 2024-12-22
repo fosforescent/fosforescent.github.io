@@ -89,7 +89,7 @@ export default function NavBar() {
             </p>
             <p>
               <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent/fosforescent-js"> Github <GitHubLogoIcon className="inline text-fospurp" /></a>
+                {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent"> Github <GitHubLogoIcon className="inline text-fospurp" /></a> */}
               </Button>
             </p>
             {/* <p>
