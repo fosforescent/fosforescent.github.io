@@ -47,57 +47,70 @@ export default function NavBar() {
             zIndex: 9,
           }} ><><HamburgerMenuIcon /> &nbsp; Menu</></Button> 
         </SheetTrigger>
-        <SheetContent className="w-[400px] sm:w-[540px] bg-gradient-radial from-green-700/20 via-cyan-600/30 to-blue-900/30 border-whispyblue/10">
+        <SheetContent className="w-[400px] sm:w-[540px] border-none p-0 bg-transparent">
           {/* <SheetHeader>
             <SheetTitle>Where to?</SheetTitle>
           </SheetHeader> */}
           <div style={{
-            display: "flex",
-            flexDirection: "column",
-            justifyContent: "center",
-            boxSizing: 'border-box',
-            paddingBottom: "2rem",
-            height: "100%",
-          }}>
-            <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fospurp" /></NavLink>
-              </Button>
-            </p>
-            {/* <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-              <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> About </NavLink>
-              </Button>
-            </p> */}
-            <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-              {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
-                <NavLink to="/uses" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Uses </NavLink>
-              </Button>
-            </p>
-            <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-              {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
-                <NavLink to="/register" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Register </NavLink>
-              </Button>
-            </p>
-            <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-              {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
-                <NavLink to="https://fosforescent.substack.com/" reloadDocument className={classFunc} onClick={() => setOpen(false)} target="_blank">Blog </NavLink>
-              </Button>
-            </p>
-            <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent"> Github <GitHubLogoIcon className="inline text-fospurp" /></a> */}
-              </Button>
-            </p>
-            {/* <p>
-              <Button variant="ghost" className="hover:bg-whispyblue/5" >
-              <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contribute</a> */}
-                {/* <NavLink reloadDocument className={classFunc} > Contribute </NavLink> */}
-              {/* </Button>
-            </p> */}
+              width: '100%',
+              height: '100%',  
+            }}
+            className="bg-gradient-to-l from-zinc-950/50 via-zinc-900/70 via-zinc-900/60 to-zinc-900/0"
+          >
+            <div
+              className={`
+                bg-gradient-to-t from-fosred/10 via-cyan-600/10 to-blue-900/30 
+                p-10 
+                `} 
+              style={{
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                boxSizing: 'border-box',
+                paddingBottom: "2rem",
+                height: "100%",
+                "maskImage": "linear-gradient(to left, black, black 80%, transparent)"
+              }}>
+              <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                  <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fospurp/90" height={"1.5rem"} width={"1.5rem"}/></NavLink>
+                </Button>
+              </p>
+              {/* <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> About </NavLink>
+                </Button>
+              </p> */}
+              <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
+                  <NavLink to="/uses" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Uses </NavLink>
+                </Button>
+              </p>
+              <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
+                  <NavLink to="/register" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Register </NavLink>
+                </Button>
+              </p>
+              <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
+                  <NavLink to="https://fosforescent.substack.com/" reloadDocument className={classFunc} onClick={() => setOpen(false)} target="_blank">Blog </NavLink>
+                </Button>
+              </p>
+              <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                  {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`} onClick={() => setOpen(false)} target="_blank" href="https://github.com/fosforescent"> Github <GitHubLogoIcon className="inline text-fospurp" /></a> */}
+                </Button>
+              </p>
+              {/* <p>
+                <Button variant="ghost" className="hover:bg-whispyblue/5" >
+                <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contribute</a> */}
+                  {/* <NavLink reloadDocument className={classFunc} > Contribute </NavLink> */}
+                {/* </Button>
+              </p> */}
+            </div>
           </div>
         </SheetContent>
       </Sheet>

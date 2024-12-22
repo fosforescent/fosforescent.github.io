@@ -11,6 +11,12 @@ body {
   overflow: hidden;
 }
 
+div[role="dialog"] p a {
+  font-size: 1.5rem;
+  box-shadow: #1117 0 0 25px 15px;
+  background-color: #1117;
+}
+
 /* .main {
   display: grid;
   grid-template-columns:

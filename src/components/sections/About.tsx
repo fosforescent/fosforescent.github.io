@@ -110,7 +110,8 @@ export default function Home() {
         justifyItems: 'center',
         // backgroundColor: '#0003'
         
-        }}  className="scrollbar border-whispyblue/10 border-b border-t">
+      }}  className="scrollbar border-whispyblue/10 border-none">
+        {/* }}  className="scrollbar border-whispyblue/10 border-b border-t"> */}
           <div style={{
             padding: '0',
             position: 'absolute',
