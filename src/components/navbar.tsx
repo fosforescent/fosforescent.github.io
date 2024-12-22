@@ -69,7 +69,7 @@ export default function NavBar() {
                 boxSizing: 'border-box',
                 paddingBottom: "2rem",
                 height: "100%",
-                "maskImage": "linear-gradient(to left, black, rgba(0,0,0,200) 80%, transparent)"
+                "maskImage": "linear-gradient(to left, black, rgba(0,0,0,230) 80%, transparent)"
               }}>
               <p>
                 <Button variant="ghost" className="hover:bg-whispyblue/5" >
