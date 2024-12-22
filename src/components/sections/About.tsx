@@ -148,7 +148,7 @@ export default function Home() {
           <p style={{
             paddingBottom: '1rem',
           }}>
-              Fosforescent aims to introduce decentralized decision-making processes into the every-day by creating a task marketplace as a proving ground for decentralized decision-making processes.  
+              Fosforescent aims to bring decentralized decision-making into everyday life by establishing a task marketplace that serves as a testing ground for collaborative governance models.  
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
@@ -158,7 +158,7 @@ export default function Home() {
                     <p style={{
             paddingBottom: '1rem',
           }}>
-            The mission is to increase the speed at which democratic decision-making processes can act, bringing greater information from the ground to more organizations while giving people a greater voice in their everyday lives.
+            The mission is to accelerate democratic decision-making processes, enabling organizations to access more ground-level information while empowering people with a stronger voice in their everyday lives.
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
@@ -168,7 +168,7 @@ export default function Home() {
           <p style={{
             paddingBottom: '1rem',
           }}>
-             Toward that end, Fosforescent aims to create a platform that seamlessly combines human and computer tasks in a runtime as well as providing readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resulting gains.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.
+             Toward that end, Fosforescent is a platform that seamlessly combines human and computer tasks in a runtime as well as providing readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resulting gains.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
