@@ -73,14 +73,14 @@ export default function NavBar() {
               }}>
               <p>
                 <Button variant="ghost" className="hover:bg-whispyblue/5" >
-                  <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fospurp/90" height={"1.5rem"} width={"1.5rem"}/></NavLink>
+                  <NavLink to="/" reloadDocument className={classFunc} onClick={() => setOpen(false)}> Home <HomeIcon className="inline text-fospurp/90" height={"1.5rem"} width={"1.5rem"}/></NavLink>
                 </Button>
               </p>
-              {/* <p>
+              <p>
                 <Button variant="ghost" className="hover:bg-whispyblue/5" >
                 <NavLink to="/about" reloadDocument className={classFunc} onClick={() => setOpen(false)}> About </NavLink>
                 </Button>
-              </p> */}
+              </p>
               <p>
                 <Button variant="ghost" className="hover:bg-whispyblue/5" >
                 {/* <a className={`text-popover-foreground inline-block drop-shadow-lg`}>Contact</a> */}
