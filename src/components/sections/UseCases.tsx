@@ -111,7 +111,7 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-5" className="border-whispyblue/10">
-          <AccordionTrigger>Simulate, Compare, and Decide</AccordionTrigger>
+          <AccordionTrigger>Simulate, compare, and decide</AccordionTrigger>
           <AccordionContent>
             <div style={{
               padding: '1rem 0',
@@ -121,7 +121,7 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-3" className="border-whispyblue/10">
-          <AccordionTrigger>Delegate Tasks</AccordionTrigger>
+          <AccordionTrigger>Delegate tasks</AccordionTrigger>
           <AccordionContent>
             <div style={{
               padding: '1rem 0',
@@ -132,7 +132,7 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-7" className="border-whispyblue/10">
-          <AccordionTrigger>Progressively Automate Anything</AccordionTrigger>
+          <AccordionTrigger>Progressively automate anything</AccordionTrigger>
           <AccordionContent>
             <div style={{
                 padding: '1rem 0',
@@ -152,7 +152,7 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem> */}
         <AccordionItem value="item-4" className="border-whispyblue/10">
-          <AccordionTrigger>Group Planning</AccordionTrigger>
+          <AccordionTrigger>Plan together</AccordionTrigger>
           <AccordionContent>
             <div style={{
               padding: '1rem 0',
@@ -163,7 +163,7 @@ export default function UseCases() {
           </AccordionContent>
         </AccordionItem>
         <AccordionItem value="item-6" className="border-whispyblue/10">
-          <AccordionTrigger>Mobile Programming Power</AccordionTrigger>
+          <AccordionTrigger>Mobile programming power</AccordionTrigger>
           <AccordionContent>
             <div style={{
               padding: '1rem 0',
