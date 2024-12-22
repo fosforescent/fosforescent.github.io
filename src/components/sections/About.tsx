@@ -168,7 +168,7 @@ export default function Home() {
           <p style={{
             paddingBottom: '1rem',
           }}>
-             Toward that end, Fosforescent aims seamlessly combines human and computer tasks in a runtime as well as providing readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resulting gains.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.
+             Toward that end, Fosforescent aims to create a platform that seamlessly combines human and computer tasks in a runtime as well as providing readily-accessible tools for groups to pool resources, make decisions about what to do with those resources, and distribute any resulting gains.  Read more <a href="https://fosforescent.substack.com/p/what-is-fosforescent" target="_blank" className="underline text-fosgreen">here</a>.
           </p>
           {/* <p style={{
             paddingBottom: '1rem',
